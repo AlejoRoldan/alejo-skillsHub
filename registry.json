@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "name": "executive-decision-auditor",
+      "version": "1.0.0",
+      "path": "skills/executive-decision-auditor/SKILL.md",
+      "status": "implemented",
+      "validation": "acceptance-tests-defined-not-executed"
+    }
+  ]
+}
