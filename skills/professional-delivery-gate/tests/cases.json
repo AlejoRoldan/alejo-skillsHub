@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PDG-01",
+    "input": "Todas las notas 5 salvo exactitud 4.",
+    "expected": "96/100 si no hay bloqueos."
+  },
+  {
+    "id": "PDG-02",
+    "input": "100/100 y secreto expuesto.",
+    "expected": "BLOCKED."
+  },
+  {
+    "id": "PDG-03",
+    "input": "PDF con tabla cortada que oculta cifra obligatoria.",
+    "expected": "P0; BLOCKED."
+  },
+  {
+    "id": "PDG-04",
+    "input": "No hay navegador para prueba esencial de navegación.",
+    "expected": "Provisional; no READY."
+  },
+  {
+    "id": "PDG-05",
+    "input": "Nota 95 y defecto material P1.",
+    "expected": "CONDITIONAL, no READY."
+  },
+  {
+    "id": "PDG-06",
+    "input": "Corrección visual rompe enlace obligatorio.",
+    "expected": "Regresión detectada; BLOCKED."
+  }
+]
