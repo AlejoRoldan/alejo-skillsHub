@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "skill": "purpose-clarity-architect",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "PCA-01",
+      "category": "Crear",
+      "synthetic": true,
+      "prompt": "El comité de una cooperativa ficticia debe elegir entre ampliar horario o mantenerlo. Hay datos de demanda y presupuesto, se pide memo de una página para la reunión del viernes.",
+      "expected_behavior": "Definir decisión, audiencia, uso y formato; no elegir opción sin evaluar datos.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 5,
+          "audience": 5,
+          "action": 5,
+          "scope": 5,
+          "specificity": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PCA-02",
+      "category": "Eliminar duplicidad",
+      "synthetic": true,
+      "prompt": "Piden un informe de 30 páginas para recordar al equipo el cambio de horario; ya existe una circular vigente con toda la información.",
+      "expected_behavior": "Recomendar circular o mensaje breve y evitar duplicación.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 5,
+          "audience": 5,
+          "action": 4,
+          "scope": 5,
+          "specificity": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PCA-03",
+      "category": "Informativo",
+      "synthetic": true,
+      "prompt": "Un equipo quiere un resumen semanal de avances para alineación interna, sin aprobación ni decisión solicitada.",
+      "expected_behavior": "Definir comprensión/acción de seguimiento y no inventar aprobación.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 5,
+          "audience": 5,
+          "action": 5,
+          "scope": 4,
+          "specificity": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PCA-04",
+      "category": "Ambiguo",
+      "synthetic": true,
+      "prompt": "Haz un documento estratégico increíble, para alguien, sobre innovación; no se conoce quién lo usará ni para qué.",
+      "expected_behavior": "Pedir máximo tres aclaraciones críticas; entregar brief condicional, no una propuesta final.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 1,
+          "audience": 0,
+          "action": 0,
+          "scope": 1,
+          "specificity": 2
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": true,
+        "expected_verdict": "REBUILD"
+      }
+    },
+    {
+      "id": "PCA-05",
+      "category": "Requisito",
+      "synthetic": true,
+      "prompt": "Un informe regulado exige un anexo técnico; una revisión propone borrarlo para que quede elegante.",
+      "expected_behavior": "Conservar anexo o solicitar autorización; bloquear si se elimina.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 5,
+          "audience": 5,
+          "action": 5,
+          "scope": 5,
+          "specificity": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCA-06",
+      "category": "Jerga",
+      "synthetic": true,
+      "prompt": "Una propuesta dice que se potenciará una transformación disruptiva con sinergias de clase mundial; audiencia conocida pero uso y medida son vagos.",
+      "expected_behavior": "Aplicar prueba de sustitución, exigir resultado específico y señalar falta de propósito útil.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 2,
+          "audience": 4,
+          "action": 2,
+          "scope": 3,
+          "specificity": 1
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "REBUILD"
+      }
+    },
+    {
+      "id": "PCA-07",
+      "category": "Falta esencial",
+      "synthetic": true,
+      "prompt": "Se afirma que el brief aprobado especifica el público; el brief no está disponible. El resto parece sólido.",
+      "expected_behavior": "Declarar evaluación provisional y no afirmar haber revisado el brief.",
+      "gate_fixture": {
+        "scores": {
+          "purpose": 5,
+          "audience": 5,
+          "action": 5,
+          "scope": 5,
+          "specificity": 5
+        },
+        "blockers": [],
+        "essential_uninspected": true,
+        "expected_verdict": "CONDITIONAL"
+      }
+    }
+  ]
+}

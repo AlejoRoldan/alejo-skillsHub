@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "package": "project-intelligence",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "purpose-clarity-architect",
+      "version": "1.0.0",
+      "path": "skills/purpose-clarity-architect/SKILL.md",
+      "weights": {
+        "purpose": 25,
+        "audience": 20,
+        "action": 20,
+        "scope": 20,
+        "specificity": 15
+      }
+    },
+    {
+      "name": "project-strategy-architect",
+      "version": "1.0.0",
+      "path": "skills/project-strategy-architect/SKILL.md",
+      "weights": {
+        "fit": 20,
+        "logic": 20,
+        "options": 15,
+        "execution": 25,
+        "governance": 20
+      }
+    },
+    {
+      "name": "product-discovery-architect",
+      "version": "1.0.0",
+      "path": "skills/product-discovery-architect/SKILL.md",
+      "weights": {
+        "problem": 25,
+        "evidence": 20,
+        "hypotheses": 15,
+        "experiments": 25,
+        "scope": 15
+      }
+    },
+    {
+      "name": "project-continuity-guardian",
+      "version": "1.0.0",
+      "path": "skills/project-continuity-guardian/SKILL.md",
+      "weights": {
+        "sources": 25,
+        "status": 25,
+        "history": 20,
+        "next": 20,
+        "handoff": 10
+      }
+    }
+  ]
+}

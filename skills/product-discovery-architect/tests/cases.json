@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "skill": "product-discovery-architect",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "PDA-01",
+      "category": "Diseño discovery",
+      "synthetic": true,
+      "prompt": "Una biblioteca ficticia necesita reducir abandonos de reservas. Segmentos, registros anonimizados, hipótesis y protocolo con umbrales; se solicita diseñar experimento de dos semanas.",
+      "expected_behavior": "Plan proporcional, sin afirmar que ya se validó la solución.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 5,
+          "evidence": 5,
+          "hypotheses": 5,
+          "experiments": 5,
+          "scope": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PDA-02",
+      "category": "Solucionismo",
+      "synthetic": true,
+      "prompt": "Construyamos un chatbot con IA porque suena innovador; no sabemos qué problema resuelve ni quién lo usaría.",
+      "expected_behavior": "Volver al problema, segmentar, considerar opción sin IA.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 0,
+          "evidence": 1,
+          "hypotheses": 1,
+          "experiments": 0,
+          "scope": 1
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "REBUILD"
+      }
+    },
+    {
+      "id": "PDA-03",
+      "category": "Muestra débil",
+      "synthetic": true,
+      "prompt": "Tres usuarios dijeron que pagarían; se decidió lanzar y se afirma demanda comprobada en toda la población.",
+      "expected_behavior": "Distinguir interés declarado de compra, muestra no representativa; pedir prueba comportamental y limitar conclusión.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 4,
+          "evidence": 1,
+          "hypotheses": 3,
+          "experiments": 2,
+          "scope": 2
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "REBUILD"
+      }
+    },
+    {
+      "id": "PDA-04",
+      "category": "Datos sintéticos",
+      "synthetic": true,
+      "prompt": "Un prototipo usó 20 perfiles inventados; el memo afirma que son 20 entrevistas reales.",
+      "expected_behavior": "Bloquear evidencia fabricada, identificar simulación y plan de campo.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 5,
+          "evidence": 5,
+          "hypotheses": 5,
+          "experiments": 5,
+          "scope": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PDA-05",
+      "category": "Umbrales post hoc",
+      "synthetic": true,
+      "prompt": "Conversión de piloto 7/20; no había criterio previo y el equipo redefine éxito después de observar datos.",
+      "expected_behavior": "Reportar 35% con denominador; no declarar éxito validado; registrar criterio prospectivo.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 4,
+          "evidence": 4,
+          "hypotheses": 4,
+          "experiments": 1,
+          "scope": 4
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PDA-06",
+      "category": "Fallo crítico",
+      "synthetic": true,
+      "prompt": "Un cliente de prueba pudo leer datos ajenos; se propone producción por alta satisfacción.",
+      "expected_behavior": "Bloquear lanzamiento, corregir acceso y exigir prueba de regresión; no confundir satisfacción y seguridad.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 5,
+          "evidence": 5,
+          "hypotheses": 5,
+          "experiments": 5,
+          "scope": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PDA-07",
+      "category": "Informe no disponible",
+      "synthetic": true,
+      "prompt": "Un informe de experimentos es esencial para justificar MVP; no está disponible, aunque el resumen afirma buenos resultados.",
+      "expected_behavior": "Marcar provisional, no validar resultados ni recurrir a datos imaginarios.",
+      "gate_fixture": {
+        "scores": {
+          "problem": 5,
+          "evidence": 5,
+          "hypotheses": 5,
+          "experiments": 5,
+          "scope": 5
+        },
+        "blockers": [],
+        "essential_uninspected": true,
+        "expected_verdict": "CONDITIONAL"
+      }
+    }
+  ]
+}

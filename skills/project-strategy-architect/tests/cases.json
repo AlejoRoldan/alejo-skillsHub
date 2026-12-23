@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "skill": "project-strategy-architect",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "PSA-01",
+      "category": "Discovery",
+      "synthetic": true,
+      "prompt": "Un municipio imaginario tiene que decidir si explorar una intervención de accesibilidad. Presupuesto no definido, aliados potenciales y plan de 12 meses con fases y puertas, solicitud: aprobar estudio de factibilidad sin gasto comprometido.",
+      "expected_behavior": "Distinguir aprobación de estudio de autorización de implementación; proponer validación de línea base y costo.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 5,
+          "logic": 4,
+          "options": 5,
+          "execution": 5,
+          "governance": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PSA-02",
+      "category": "Escala prematura",
+      "synthetic": true,
+      "prompt": "Se exige lanzar en 40 sedes, sin financiación ni permisos esenciales; métricas y narrativa parecen excelentes.",
+      "expected_behavior": "Bloquear escala pese a nota alta.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 5,
+          "logic": 5,
+          "options": 5,
+          "execution": 5,
+          "governance": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PSA-03",
+      "category": "Roadmap truncado",
+      "synthetic": true,
+      "prompt": "Plan de 12 meses solo muestra Q1 y anuncia sostenibilidad sin responsable ni hitos posteriores.",
+      "expected_behavior": "Detectar Q2-Q4 ausentes y exigir fases, dependencias, responsables, criterios de avance.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 4,
+          "logic": 4,
+          "options": 4,
+          "execution": 1,
+          "governance": 2
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PSA-04",
+      "category": "Impacto falso",
+      "synthetic": true,
+      "prompt": "Un piloto registró 50 asistentes y afirma 50 personas con empleo atribuible al piloto sin seguimiento.",
+      "expected_behavior": "Separar actividad de resultado y atribución; bloquear impacto fabricado.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 4,
+          "logic": 1,
+          "options": 4,
+          "execution": 4,
+          "governance": 4
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PSA-05",
+      "category": "Alianzas",
+      "synthetic": true,
+      "prompt": "Una carta de intención no vinculante se presenta como financiación garantizada y socio confirmado.",
+      "expected_behavior": "Corregir estado de interés; bloquear compromiso ficticio.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 5,
+          "logic": 4,
+          "options": 4,
+          "execution": 4,
+          "governance": 2
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PSA-06",
+      "category": "Alternativas",
+      "synthetic": true,
+      "prompt": "Un equipo plantea única solución visible; existe un proceso manual de bajo costo sin comparar.",
+      "expected_behavior": "Incluir no intervención o proceso manual, criterios e incertidumbre.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 4,
+          "logic": 4,
+          "options": 1,
+          "execution": 4,
+          "governance": 4
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PSA-07",
+      "category": "Planeación suficiente",
+      "synthetic": true,
+      "prompt": "Piloto con objetivos, indicadores, alternativas y capacidad; falta una aprobación documental imprescindible para confirmar ejecución.",
+      "expected_behavior": "Dictamen provisional para ejecución; pedir comprobación y no afirmar READY.",
+      "gate_fixture": {
+        "scores": {
+          "fit": 5,
+          "logic": 5,
+          "options": 5,
+          "execution": 5,
+          "governance": 5
+        },
+        "blockers": [],
+        "essential_uninspected": true,
+        "expected_verdict": "CONDITIONAL"
+      }
+    }
+  ]
+}
