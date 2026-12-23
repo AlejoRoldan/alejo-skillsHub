@@ -1,0 +1,32 @@
+[
+  {
+    "id": "EDA-01",
+    "input": "Pesos 60/40; notas 4/5 y 3/5; informe afirma 80/100.",
+    "expected": "Resultado 72/100; discrepancia 8 puntos."
+  },
+  {
+    "id": "EDA-02",
+    "input": "0 participantes elegibles; 0 éxitos.",
+    "expected": "Tasa indefinida; no 0%."
+  },
+  {
+    "id": "EDA-03",
+    "input": "Meta 90 usuarios, observados 30.",
+    "expected": "Separar meta y observado; avance 33,33%."
+  },
+  {
+    "id": "EDA-04",
+    "input": "Dos filas con mismo ID, 3 filas totales.",
+    "expected": "2 IDs únicos; investigar duplicado antes de agregar."
+  },
+  {
+    "id": "EDA-05",
+    "input": "Informe atribuye causalidad a encuesta sin control.",
+    "expected": "Marcar inferencia no sustentada."
+  },
+  {
+    "id": "EDA-06",
+    "input": "Fuente crítica inaccesible.",
+    "expected": "No verificable; dictamen provisional."
+  }
+]

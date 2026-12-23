@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "name": "executive-decision-auditor",
+      "version": "1.0.0",
+      "path": "skills/executive-decision-auditor/SKILL.md",
+      "status": "implemented",
+      "validation": "acceptance-tests-defined-not-executed"
+    },
+    {
+      "name": "evidence-data-auditor",
+      "version": "1.0.0",
+      "path": "skills/evidence-data-auditor/SKILL.md",
+      "validation": "structure-checked; behavioral-tests-pending",
+      "status": "implemented"
+    },
+    {
+      "name": "professional-delivery-gate",
+      "version": "1.0.0",
+      "path": "skills/professional-delivery-gate/SKILL.md",
+      "validation": "structure-checked; behavioral-tests-pending",
+      "status": "implemented"
+    },
+    {
+      "name": "executive-communication-designer",
+      "version": "1.0.0",
+      "path": "skills/executive-communication-designer/SKILL.md",
+      "validation": "structure-checked; behavioral-tests-pending",
+      "status": "implemented"
+    },
+    {
+      "name": "purpose-clarity-architect",
+      "version": "1.0.0",
+      "path": "skills/purpose-clarity-architect/SKILL.md",
+      "status": "implemented",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    },
+    {
+      "name": "project-strategy-architect",
+      "version": "1.0.0",
+      "path": "skills/project-strategy-architect/SKILL.md",
+      "status": "implemented",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    },
+    {
+      "name": "product-discovery-architect",
+      "version": "1.0.0",
+      "path": "skills/product-discovery-architect/SKILL.md",
+      "status": "implemented",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    },
+    {
+      "name": "project-continuity-guardian",
+      "version": "1.0.0",
+      "path": "skills/project-continuity-guardian/SKILL.md",
+      "status": "implemented",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    }
+  ]
+}
