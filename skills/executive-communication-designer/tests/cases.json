@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ECD-01",
+    "input": "Propuesta sin presupuesto aprobado.",
+    "expected": "Presentar solicitud de estructuración; presupuesto pendiente."
+  },
+  {
+    "id": "ECD-02",
+    "input": "Informe de actividad sin decisión solicitada.",
+    "expected": "Resumen informativo sin inventar petición."
+  },
+  {
+    "id": "ECD-03",
+    "input": "Meta de 100 y resultado de 40.",
+    "expected": "Distinguir meta y resultado en texto y gráfico."
+  },
+  {
+    "id": "ECD-04",
+    "input": "Presentación con 300 palabras en una lámina.",
+    "expected": "Redistribuir en láminas con mensaje claro."
+  },
+  {
+    "id": "ECD-05",
+    "input": "Aliado potencial sin acuerdo.",
+    "expected": "No afirmar alianza ni usar logo como aval."
+  },
+  {
+    "id": "ECD-06",
+    "input": "Traducción cambia 12 meses a 12 semanas.",
+    "expected": "Detectar y corregir discrepancia."
+  }
+]
