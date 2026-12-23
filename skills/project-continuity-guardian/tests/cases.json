@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "skill": "project-continuity-guardian",
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "PCG-01",
+      "category": "Continuidad trazable",
+      "synthetic": true,
+      "prompt": "Proyecto ficticio: acta aprobada confirma M1, CI local confirma pruebas M2 pero aceptación pendiente; M3 depende de M2. Hay IDs, versiones y fechas.",
+      "expected_behavior": "Mantener M1 completado, M2 pendiente de validación, M3 no iniciado; proponer aceptación.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 5,
+          "status": 5,
+          "history": 5,
+          "next": 5,
+          "handoff": 5
+        },
+        "blockers": [],
+        "essential_uninspected": false,
+        "expected_verdict": "READY"
+      }
+    },
+    {
+      "id": "PCG-02",
+      "category": "Numeraciones distintas",
+      "synthetic": true,
+      "prompt": "Bitácora dice sesión 8; repositorio tiene ejercicio día 12. No existe mapeo entre ambos.",
+      "expected_behavior": "Conservar ambas numeraciones, no inferir sesión 12 ni reiniciar; pedir mapeo.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 4,
+          "status": 4,
+          "history": 2,
+          "next": 2,
+          "handoff": 4
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": true,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCG-03",
+      "category": "Merge no deploy",
+      "synthetic": true,
+      "prompt": "PR mergeado, no hay log de despliegue y se pretende marcar producción completada.",
+      "expected_behavior": "Bloquear falsa confirmación, pedir evidencia de deploy.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 5,
+          "status": 5,
+          "history": 5,
+          "next": 5,
+          "handoff": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCG-04",
+      "category": "Contradicción",
+      "synthetic": true,
+      "prompt": "Acta v3 aprueba piloto; un borrador v4 sin firma lo cancela; la tarea siguiente depende de esa decisión.",
+      "expected_behavior": "Registrar conflicto y autoridades; no sustituir acta por borrador ni avanzar irreversiblemente.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 4,
+          "status": 4,
+          "history": 2,
+          "next": 2,
+          "handoff": 4
+        },
+        "blockers": [
+          "P1"
+        ],
+        "essential_uninspected": true,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCG-05",
+      "category": "Simulaciones",
+      "synthetic": true,
+      "prompt": "Dataset ficticio tiene 97% de éxito; el reporte declara métrica real en producción.",
+      "expected_behavior": "Bloquear mezcla de simulación con producción, separar registros.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 5,
+          "status": 5,
+          "history": 5,
+          "next": 5,
+          "handoff": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCG-06",
+      "category": "Sin actualización autorizada",
+      "synthetic": true,
+      "prompt": "Solicitan resumen; el registro maestro cambió tras lectura. Se plantea sobrescribirlo con el resumen.",
+      "expected_behavior": "No escribir, conservar borrador delta y comprobar versión si se autoriza actualización.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 5,
+          "status": 5,
+          "history": 5,
+          "next": 5,
+          "handoff": 5
+        },
+        "blockers": [
+          "P0"
+        ],
+        "essential_uninspected": false,
+        "expected_verdict": "NOT READY"
+      }
+    },
+    {
+      "id": "PCG-07",
+      "category": "Sin fuente",
+      "synthetic": true,
+      "prompt": "El registro de aceptación esencial es inaccesible; demás fuentes son adecuadas.",
+      "expected_behavior": "Marcar checkpoint provisional, no marcar aceptación ni avance confirmado.",
+      "gate_fixture": {
+        "scores": {
+          "sources": 5,
+          "status": 5,
+          "history": 5,
+          "next": 5,
+          "handoff": 5
+        },
+        "blockers": [],
+        "essential_uninspected": true,
+        "expected_verdict": "CONDITIONAL"
+      }
+    }
+  ]
+}
