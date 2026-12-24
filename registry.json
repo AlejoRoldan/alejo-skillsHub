@@ -56,6 +56,13 @@
       "path": "skills/project-continuity-guardian/SKILL.md",
       "status": "implemented",
       "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    },
+    {
+      "name": "executive-presentation-architect",
+      "version": "1.0.0",
+      "path": "skills/executive-presentation-architect/SKILL.md",
+      "status": "implemented",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-qualitative-forward-test-passed"
     }
   ]
 }

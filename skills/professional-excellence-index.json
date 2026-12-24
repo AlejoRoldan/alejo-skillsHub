@@ -18,6 +18,12 @@
       "version": "1.0.0",
       "path": "skills/executive-communication-designer/SKILL.md",
       "validation": "structure-checked; behavioral-tests-pending"
+    },
+    {
+      "name": "executive-presentation-architect",
+      "version": "1.0.0",
+      "path": "skills/executive-presentation-architect/SKILL.md",
+      "validation": "structure-checked; deterministic-gates-passed; one-synthetic-qualitative-forward-test-passed"
     }
   ]
 }
