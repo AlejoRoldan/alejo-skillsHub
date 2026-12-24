@@ -1,3 +1,6 @@
 # Changelog
+## 2026-12-24
+- Executive Presentation Architect v1.0.0: narrativa visual, dirección de arte, rúbrica, validación y casos sintéticos; integración con el catálogo y flujo de entrega.
+
 ## 2026-12-23
 - Incorporación de Executive Decision Auditor v1.0.0 y casos de aceptación propuestos.
