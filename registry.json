@@ -56,6 +56,13 @@
       "path": "skills/project-continuity-guardian/SKILL.md",
       "status": "implemented",
       "validation": "structure-checked; deterministic-gates-passed; one-synthetic-behavioral-scenario-passed"
+    },
+    {
+      "name": "executive-audiovisual-architect",
+      "version": "1.0.0",
+      "path": "skills/executive-audiovisual-architect/SKILL.md",
+      "status": "implemented",
+      "validation": "14-deterministic-tests-passed; qualitative-scenarios-defined"
     }
   ]
 }
