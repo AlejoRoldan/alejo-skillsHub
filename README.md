@@ -18,7 +18,7 @@ Este repositorio reúne procedimientos reutilizables para elevar la calidad del 
 
 ## Catálogo de skills
 
-Nueve skills con versión **1.0.0**. El [registro central](registry.json) identifica las rutas, versiones y estado de validación de cada una. Lee siempre el archivo `SKILL.md` correspondiente antes de aplicarla.
+Diez skills con versión **1.0.0**. El [registro central](registry.json) identifica las rutas, versiones y estado de validación de cada una. Lee siempre el archivo `SKILL.md` correspondiente antes de aplicarla.
 
 | Skill | Cuándo usarla | Entregable o decisión clave |
 | --- | --- | --- |
@@ -29,10 +29,11 @@ Nueve skills con versión **1.0.0**. El [registro central](registry.json) identi
 | [Evidence & Data Auditor](skills/evidence-data-auditor/SKILL.md) | Al verificar fuentes, afirmaciones, cifras, fórmulas y resultados. | Registro de evidencia, cálculos, discrepancias, cobertura y límites de verificación. |
 | [Executive Decision Auditor](skills/executive-decision-auditor/SKILL.md) | Antes de presentar una propuesta para la consideración de líderes o decisores. | Dictamen de preparación, rúbrica, alternativas, supuestos, riesgos y condiciones de cierre. |
 | [Executive Communication Designer](skills/executive-communication-designer/SKILL.md) | Cuando se necesita comunicar una estrategia, recomendación o avance a una audiencia determinada. | Memo, informe o presentación ejecutiva precisa, con narrativa y diseño fieles a las fuentes. |
+| [Executive Presentation Architect](skills/executive-presentation-architect/SKILL.md) | Para keynotes, presentaciones ejecutivas, pitch decks y narrativa visual de alta exigencia. | Storyboard, dirección de arte, presentación editable según herramientas y rúbrica de 100 puntos con puertas visuales. |
 | [Executive Audiovisual Architect](skills/executive-audiovisual-architect/SKILL.md) | Al crear videos conceptuales, demos y experiencias audiovisuales ejecutivas. | Brief, storyboard, producción, rúbrica, accesibilidad y handoff a presentación. |
 | [Professional Delivery Gate](skills/professional-delivery-gate/SKILL.md) | Antes de compartir, entregar o proponer desplegar un artefacto. | Matriz de requisitos, pruebas, hallazgos, correcciones y dictamen de calidad de la versión real. |
 
-Las skills son complementarias, no pasos obligatorios en cada tarea. Por ejemplo, un informe puramente informativo no necesita inventar una decisión ni pasar por discovery de producto si no hay producto que definir.
+Las skills son complementarias, no nueve pasos obligatorios en cada tarea. Por ejemplo, un informe puramente informativo no necesita inventar una decisión ni pasar por discovery de producto si no hay producto que definir.
 
 ## Cómo empezar
 
@@ -85,7 +86,9 @@ flowchart TD
     E --> F["Evidence & Data Auditor"]
     F --> G["Executive Decision Auditor — si hay decisión"]
     G --> H["Executive Communication Designer"]
-    H --> I["Professional Delivery Gate"]
+    H --> P["Executive Presentation Architect — si es deck"]
+    P --> I["Professional Delivery Gate"]
+    H --> I
     I --> J{"¿Listo para la fase?"}
     J -->|No| K["Corregir hallazgos y reevaluar"]
     K --> F
@@ -156,6 +159,7 @@ alejo-skillsHub/
 │   ├── professional-delivery-gate/
 │   ├── executive-communication-designer/
 │   ├── executive-audiovisual-architect/
+│   ├── executive-presentation-architect/
 │   ├── purpose-clarity-architect/
 │   ├── project-strategy-architect/
 │   ├── product-discovery-architect/
@@ -189,6 +193,8 @@ Este comando comprueba las cuatro skills de Project Intelligence: estructura, fr
 - 28/28 fixtures deterministas de puntuación y bloqueo.
 - 15/15 pruebas adicionales de frontera e input inválido.
 - Cuatro escenarios cualitativos independientes (uno por skill).
+
+Para Executive Presentation Architect, ejecuta `python3 -m unittest discover -s skills/executive-presentation-architect/tests -v`. Sus pruebas no certifican calidad visual ni recordación.
 
 Consulta el [informe de validación](skills/project-intelligence-validation.md) para resultados y límites. Las pruebas deterministas no demuestran por sí solas que un modelo razone correctamente sobre cualquier proyecto. Las otras skills conservan su estado de validación individual en el registro; no se certifica toda la colección por los resultados de un paquete.
 
