@@ -18,7 +18,7 @@ Este repositorio reúne procedimientos reutilizables para elevar la calidad del 
 
 ## Catálogo de skills
 
-Ocho skills con versión **1.0.0**. El [registro central](registry.json) identifica las rutas, versiones y estado de validación de cada una. Lee siempre el archivo `SKILL.md` correspondiente antes de aplicarla.
+Nueve skills con versión **1.0.0**. El [registro central](registry.json) identifica las rutas, versiones y estado de validación de cada una. Lee siempre el archivo `SKILL.md` correspondiente antes de aplicarla.
 
 | Skill | Cuándo usarla | Entregable o decisión clave |
 | --- | --- | --- |
@@ -29,9 +29,10 @@ Ocho skills con versión **1.0.0**. El [registro central](registry.json) identif
 | [Evidence & Data Auditor](skills/evidence-data-auditor/SKILL.md) | Al verificar fuentes, afirmaciones, cifras, fórmulas y resultados. | Registro de evidencia, cálculos, discrepancias, cobertura y límites de verificación. |
 | [Executive Decision Auditor](skills/executive-decision-auditor/SKILL.md) | Antes de presentar una propuesta para la consideración de líderes o decisores. | Dictamen de preparación, rúbrica, alternativas, supuestos, riesgos y condiciones de cierre. |
 | [Executive Communication Designer](skills/executive-communication-designer/SKILL.md) | Cuando se necesita comunicar una estrategia, recomendación o avance a una audiencia determinada. | Memo, informe o presentación ejecutiva precisa, con narrativa y diseño fieles a las fuentes. |
+| [Executive Audiovisual Architect](skills/executive-audiovisual-architect/SKILL.md) | Al crear videos conceptuales, demos y experiencias audiovisuales ejecutivas. | Brief, storyboard, producción, rúbrica, accesibilidad y handoff a presentación. |
 | [Professional Delivery Gate](skills/professional-delivery-gate/SKILL.md) | Antes de compartir, entregar o proponer desplegar un artefacto. | Matriz de requisitos, pruebas, hallazgos, correcciones y dictamen de calidad de la versión real. |
 
-Las skills son complementarias, no ocho pasos obligatorios en cada tarea. Por ejemplo, un informe puramente informativo no necesita inventar una decisión ni pasar por discovery de producto si no hay producto que definir.
+Las skills son complementarias, no pasos obligatorios en cada tarea. Por ejemplo, un informe puramente informativo no necesita inventar una decisión ni pasar por discovery de producto si no hay producto que definir.
 
 ## Cómo empezar
 
@@ -154,6 +155,7 @@ alejo-skillsHub/
 │   ├── evidence-data-auditor/
 │   ├── professional-delivery-gate/
 │   ├── executive-communication-designer/
+│   ├── executive-audiovisual-architect/
 │   ├── purpose-clarity-architect/
 │   ├── project-strategy-architect/
 │   ├── product-discovery-architect/
